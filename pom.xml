@@ -15,7 +15,7 @@
       <!-- Versions des dépendances -->
       <junit.jupiter.version>5.11.4</junit.jupiter.version>
       <surefire.version>2.22.2</surefire.version>
-      <lombok.version>1.18.38</lombok.version>
+      <lombok.version>1.18.42</lombok.version>
     </properties>
 
     <build>
